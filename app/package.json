@@ -1,0 +1,21 @@
+{
+  "name": "zero-downtime-deployment",
+  "version": "1.0.0",
+  "description": "devOps deployment starategy",
+  "keywords": [
+    "devOps",
+    "deployment"
+  ],
+  "license": "ISC",
+  "author": "Naeem Biswass Niloy",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start" : "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
